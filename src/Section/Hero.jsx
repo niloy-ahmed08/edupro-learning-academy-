@@ -112,7 +112,7 @@ const Hero = () => {
           {/* Main Image */}
           <div className="relative overflow-hidden rounded-[35px] border border-white/10 bg-white/5 p-3 shadow-2xl shadow-orange-500/10">
             <img
-              src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=900"
+              src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=900"
               alt="Students celebrating academic success"
               className="h-[420px] w-full rounded-[28px] object-cover"
             />

@@ -1,19 +1,24 @@
 import React from 'react'
-import NavBar from './Components/NavBar'
-import Footer from './Components/Footer'
 import Hero from './Section/Hero'
 import About from './Section/About'
 import Courses from './Section/Courses'
+import Teachers from './Section/Teachers'
+import Results from './Section/Results'
+import Contact from './Section/Contact'
+import Testimonials from './Section/Testimonials'
 
 
 const Home = () => {
   return (
     <div>
-      <NavBar/>
+  
       <Hero/>
       <About/>
       <Courses/>
-      <Footer/>
+      <Teachers/>
+      <Results/>
+      <Testimonials/>
+      <Contact/>
     </div>
   )
 }

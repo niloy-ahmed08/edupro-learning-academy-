@@ -9,6 +9,7 @@ import {
   FiUsers,
   FiArrowUpRight,
 } from "react-icons/fi";
+import { NavLink } from 'react-router';
 
 const features = [
   "Experienced & Expert Teachers",
@@ -22,7 +23,7 @@ const About = () => {
   return (
     <>
    <section
-      id="about"
+      
       className="relative overflow-hidden bg-[#0b1b30] px-5 py-24 text-white lg:px-10"
     >
       <div className="mx-auto grid max-w-7xl items-center gap-16 lg:grid-cols-2">
@@ -116,13 +117,13 @@ const About = () => {
             </div>
           </div>
 
-          <a
-            href="#courses"
+          <NavLink
+            to={'/course'}
             className="mt-9 inline-flex items-center gap-3 rounded-full bg-orange-500 px-7 py-4 font-bold transition hover:bg-orange-600"
           >
             Explore Our Courses
             <FiArrowUpRight />
-          </a>
+          </NavLink>
         </motion.div>
       </div>
     </section>

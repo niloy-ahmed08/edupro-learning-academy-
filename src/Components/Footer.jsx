@@ -11,7 +11,22 @@ import {
   FiYoutube,
   FiTwitter,
 } from "react-icons/fi";
+import { NavLink } from 'react-router';
+
+
+const navLinks = [
+  { name: "Home", to: "/" },
+  { name: "About", to: "/about" },
+  { name: "Courses", to: "/course" },
+  { name: "Teachers", to: "/teachers" },
+  { name: "Results", to: "/results" },
+  { name: "Contact", to: "/contact" },
+];
+
 const Footer = () => {
+
+
+
   return (
     <>
      <footer
@@ -73,22 +88,15 @@ const Footer = () => {
             </h3>
 
             <ul className="space-y-4 text-sm text-gray-400">
-              {[
-                ["Home", "#home"],
-                ["About Us", "#about"],
-                ["Our Courses", "#courses"],
-                ["Our Teachers", "#teachers"],
-                ["Student Results", "#results"],
-                ["Contact Us", "#contact"],
-              ].map(([name, link]) => (
-                <li key={name}>
-                  <a
-                    href={link}
-                    className="transition hover:pl-2 hover:text-orange-400"
-                  >
-                    {name}
-                  </a>
-                </li>
+              {navLinks.map((link) => (
+                <NavLink
+              key={link.name}
+              to={link.to}
+              className="space-y-4 text-sm block text-gray-400"
+              // className={navStyle}
+            >
+              {link.name}
+            </NavLink>
               ))}
             </ul>
           </div>
